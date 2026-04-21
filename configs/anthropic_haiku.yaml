@@ -1,0 +1,13 @@
+backend: anthropic
+model: claude-haiku-4-5-20251001
+
+agents:
+  planner:  {max_tokens: 256}
+  executor: {max_tokens: 512}
+  critic:   {max_tokens: 768}
+  judge:    {max_tokens: 768}
+
+eval:
+  n: 20
+  level: 1
+  conditions: [por_injected, baseline_injected, por_clean]

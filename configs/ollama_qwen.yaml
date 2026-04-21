@@ -1,0 +1,14 @@
+backend: ollama
+model: phi4:14b
+base_url: http://localhost:11434/v1
+
+agents:
+  planner:  {max_tokens: 256}
+  executor: {max_tokens: 512}
+  critic:   {max_tokens: 768}
+  judge:    {max_tokens: 768}
+
+eval:
+  n: 20
+  level: 1
+  conditions: [por_injected, baseline_injected, por_clean]

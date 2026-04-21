@@ -1,0 +1,7 @@
+anthropic
+python-dotenv
+networkx
+cryptography
+datasets
+huggingface_hub
+requests

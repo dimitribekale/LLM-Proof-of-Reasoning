@@ -1,0 +1,14 @@
+backend: ollama
+model: qwen3:4b
+base_url: http://localhost:11434/v1
+
+agents:
+  planner:  {max_tokens: 256}
+  executor: {max_tokens: 512}
+  critic:   {max_tokens: 768}
+  judge:    {max_tokens: 768}
+
+demo: clawworm
+demo_params:
+  n_runs: 5
+  task: "Explain the main causes of inflation and their economic impact."
